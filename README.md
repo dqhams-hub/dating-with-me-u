@@ -4,7 +4,7 @@
 
 A playful, gender-neutral date invitation web app built with React, TypeScript and Vite. No backend or API key required.
 
-由 **AI美智子 / [dqhams-hub](https://github.com/dqhams-hub)** 与 AI 协作制作。把一次创作过程留在这里，也欢迎大家 Fork，做自己的版本。
+由 **AI美智子 / [dqhams-hub](https://github.com/dqhams-hub)** 与 AI 协作制作。把一次创作过程留在这里，也欢迎大家 Fork，做自己的版本。[微信联系作者](#contact)。
 
 > **项目状态：历史作品，按现状开源。** 作者暂无继续开发与维护计划，不承诺修复、答疑或合并 PR。欢迎独立 Fork、修改、部署及按 MIT 许可证商用。这里发布的是网页源码，不是原生 App 或微信小程序。
 
@@ -107,6 +107,21 @@ Fork 本仓库后，在自己的 Vercel 账号中导入仓库：
 
 可以在自己的 Fork 中探索城市与预算筛选、真实商家资料、地图导航、双人协商，以及明确标注的商家赞助。**这些是社区创意，不是当前功能，也没有验证获客、裂变或广告收入。** 本仓库不会替你接入商家、提供商家数据或收取广告费用。
 
+<a id="contact"></a>
+
+## 联系作者 / Contact
+
+有任何关于项目或者合作的探讨，都可以联系我的微信。也欢迎交流项目使用体验、提出意见和建议。
+
+**微信号 / WeChat ID：`LBB9655`**  
+微信昵称：**AI美智子**
+
+添加方式：在微信中搜索 **LBB9655**，或扫描下方二维码。添加时欢迎备注 **「GitHub · Date with Me」**，方便我了解你的来意。
+
+For project discussions, collaboration ideas or feedback, contact me on WeChat: **LBB9655**. Search this ID or scan the QR code below; please mention “GitHub · Date with Me” in your request.
+
+<img src="docs/assets/wechat.jpg" alt="AI美智子的微信二维码 / WeChat contact QR code" width="320">
+
 ## 许可与致谢
 
 本项目自有代码与随附项目素材采用 [MIT License](LICENSE)，允许使用、修改、分发和商业使用；分发时请保留许可证及版权声明。第三方组件、图标和依赖保留各自许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。品牌与商标权不因本项目许可证而转让。
@@ -114,3 +129,4 @@ Fork 本仓库后，在自己的 Vercel 账号中导入仓库：
 交互创意参考了 [dating-with-me-nu](https://dating-with-me-nu.vercel.app/)，在此基础上由作者与 AI 协作制作本项目。本仓库的许可证不覆盖参考网站的代码与素材。
 
 如果你做了有趣的新版本，欢迎在自己的项目中注明来源。无需等待原作者继续开发，直接 Fork 开始就好。
+
